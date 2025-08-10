@@ -1,1 +1,3 @@
 # Model-calculator-
+This project is a simple yet functional calculator interface built entirely with HTML and CSS. The layout is designed using HTML to structure the calculator’s display and buttons, while CSS is used to style it with a clean, modern look. The design includes a responsive grid for number and operation keys, a display screen to show input/output, and hover effects for a smooth user experience. Although this version focuses on front-end design without JavaScript functionality, it serves as a great starting point for integrating interactive logic later.
+![image alt](https://github.com/ImYuvi18/Model-calculator-/blob/main/cal.jpeg)
